@@ -74,7 +74,7 @@ Make sure you have node and pnpm installed.
 2. Install all dependencies
 
    ```sh
-   pnpm install
+   pnpm install --frozen-lockfile
    ```
 
 3. Build all packages
