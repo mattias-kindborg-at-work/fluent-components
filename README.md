@@ -6,16 +6,16 @@
 
 The React packages are based on the `@fluentui/react-*` **v9** packages.
 
-- [`@axiscommunications/fluent-theme`](theme/docs/README.md) - an Axis branded theme
-- [`@axiscommunications/fluent-icons`](icons/docs/README.md) - custom Axis icons
-- [`@axiscommunications/fluent-hooks`](hooks/docs/README.md) - react hooks to use with fluent components
-- [`@axiscommunications/fluent-styles`](styles/docs/README.md) - styles to use with fluent components
-- [`@axiscommunications/fluent-stepper`](components/stepper/docs/README.md) - a stepper component for building e.g. wizards
-- [`@axiscommunications/fluent-slider`](components/slider/docs/README.md) - various slider components
-- [`@axiscommunications/fluent-topbar`](components/topbar/docs/README.md) - top level bar that hosts app and organization selection and menus
-- [`@axiscommunications/fluent-empty-view`](components/empty-view/docs/README.md) - Empty view component that displays when there is no data
-- [`@axiscommunications/fluent-password-input`](components/password-input/docs/README.md) - a password input that lets you reveal the password
-- [`@axiscommunications/fluent-illustrations`](illustrations/docs/README.md) - axis branded illustrations
+- [`@axiscommunications/fluent-theme`](theme/README.md) - an Axis branded theme
+- [`@axiscommunications/fluent-icons`](icons/README.md) - custom Axis icons
+- [`@axiscommunications/fluent-hooks`](hooks/README.md) - react hooks to use with fluent components
+- [`@axiscommunications/fluent-styles`](styles/README.md) - styles to use with fluent components
+- [`@axiscommunications/fluent-stepper`](components/stepper/README.md) - a stepper component for building e.g. wizards
+- [`@axiscommunications/fluent-slider`](components/slider/README.md) - various slider components
+- [`@axiscommunications/fluent-topbar`](components/topbar/README.md) - top level bar that hosts app and organization selection and menus
+- [`@axiscommunications/fluent-empty-view`](components/empty-view/README.md) - Empty view component that displays when there is no data
+- [`@axiscommunications/fluent-password-input`](components/password-input/README.md) - a password input that lets you reveal the password
+- [`@axiscommunications/fluent-illustrations`](illustrations/README.md) - axis branded illustrations
 
 ## Usage
 
@@ -135,7 +135,9 @@ will pick up changes only after running `pnpm build`, not when source files chan
    ```
 
 4. Create a PR on GitHub, and when it's merged, it will automatically
-   deploy NPM packages and create a GitHub release.
+   publish the packages to both GitHub Packages and npmjs, and create a
+   GitHub release.
+
    Make sure the `rel` branch is removed after the PR is merged,
    that makes it easier to re-use it later on.
 

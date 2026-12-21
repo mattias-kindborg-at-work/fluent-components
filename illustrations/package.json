@@ -56,8 +56,5 @@
   "peerDependencies": {
     "@axiscommunications/fluent-theme": ">=9.0.0",
     "react": ">=16.14.0 <20.0.0"
-  },
-  "publishConfig": {
-    "registry": "https://npm.pkg.github.com/"
   }
 }
