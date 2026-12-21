@@ -19,29 +19,13 @@ The React packages are based on the `@fluentui/react-*` **v9** packages.
 
 ## Usage
 
-1. Add registry to `.npmrc`, `.yarnrc` or similar, as well as your GitHub token:
-
-   ```
-   @axiscommunications:registry=https://npm.pkg.github.com
-   //npm.pkg.github.com/:_authToken=TOKEN
-   ```
-
-   If using `.yarnrc.yml` this would instead be:
-
-   ```
-   npmScopes:
-     axiscommunications:
-       npmRegistryServer: "https://npm.pkg.github.com"
-       npmAuthToken: TOKEN
-   ```
-
-2. Add the `@fluentui/react-components`, `@fluentui/react-icons`, `@axiscommunications/fluent-theme` and `@axiscommunications/fluent-icons` packages.
+1. Add the `@fluentui/react-components`, `@fluentui/react-icons`, `@axiscommunications/fluent-theme` and `@axiscommunications/fluent-icons` packages.
 
    ```sh
    npm add @fluentui/react-components @fluentui/react-icons @axiscommunications/fluent-theme @axiscommunications/fluent-icons
    ```
 
-3. Start using Fluent UI v9 in and the Axis theme in in your application
+2. Start using Fluent UI v9 in and the Axis theme in in your application
 
    ```tsx
    import React from "react";
@@ -60,6 +44,37 @@ The React packages are based on the `@fluentui/react-*` **v9** packages.
      </React.StrictMode>
    );
    ```
+
+## Using GitHub Packages
+
+The packages were originally published only to GitHub Packages. If you are an existing consumer, you can keep pulling them from there, since we continue to publish new versions to GitHub Packages as well, with the same names and the same versions as on npmjs.
+
+If you stay on GitHub Packages, keep this registry configuration. It is not needed when installing from npmjs.
+
+`.npmrc` (the token is a classic personal access token with `read:packages`):
+
+```
+@axiscommunications:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=TOKEN
+```
+
+`.yarnrc.yml`:
+
+```
+npmScopes:
+  axiscommunications:
+    npmRegistryServer: "https://npm.pkg.github.com"
+    npmAuthToken: TOKEN
+```
+
+### Move to npmjs
+
+1. Remove the `@axiscommunications:registry=...` and `//npm.pkg.github.com/:_authToken=...` lines from `.npmrc`, or the `npmScopes.axiscommunications` block from `.yarnrc.yml`. Also check user-level and CI-level configuration. As long as the scope mapping exists, `@axiscommunications/*` keeps being resolved from GitHub Packages.
+2. Regenerate the `@axiscommunications/*` entries in your lockfile. Their `resolved` URLs point at `npm.pkg.github.com`, so a plain install keeps using them. Remove those entries and reinstall, then commit the result:
+3. No code change is needed, since the versions are the same on both registries.
+
+Verify that the `@axiscommunications/*` entries in the lockfile now point at 
+`registry.npmjs.org`.
 
 ## Contributing
 

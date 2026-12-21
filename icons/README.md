@@ -21,7 +21,7 @@ root.render(
 );
 ```
 
-Axis custom icons in this package are consumed via `npm.pkg.github.com` as `@axiscommunications/fluent-icons` or as [fonts](https://github.com/AxisCommunications/fluent-components/tree/main/icons/fonts).
+Axis custom icons in this package are available on npmjs as `@axiscommunications/fluent-icons` or as [fonts](https://github.com/AxisCommunications/fluent-components/tree/main/icons/fonts).
 
 ```tsx
 import React from "react";

@@ -1,7 +1,7 @@
 # Theme - @axiscommunications/fluent-theme
 
 An Axis branded theme for Fluent UI v9. Extended with custom tokens.
-Axis themes in this package are consumed via `npm.pkg.github.com` as `@axiscommunications/fluent-theme`.
+Axis themes in this package are available on npmjs as `@axiscommunications/fluent-theme`.
 
 ```tsx
 import React from "react";
